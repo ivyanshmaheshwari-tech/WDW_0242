@@ -1,0 +1,143 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+    margin: 0;
+    padding: 30px;
+}
+
+.container {
+    width: 95%;
+    margin: auto;
+    background-color: #ffffff;
+    border: 3px solid #173653;
+    border-radius: 15px;
+    padding: 10px;
+}
+
+header {
+    background-color: #173653;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+header h1 {
+    font-size: 25px;
+    margin: 5px;
+}
+
+header p {
+    font-size: 13px;
+    margin-left: 5px;
+}
+
+nav {
+    background-color: #173653;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.product {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px;
+}
+
+.laptop {
+    width: 280px;
+    text-align: center;
+}
+
+.screen {
+    height: 120px;
+    background-color: #0757a6;
+    border: 7px solid #222222;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.circle {
+    height: 100px;
+    width: 100px;
+    background-color: #35a9d0;
+    border-radius: 50%;
+}
+
+.base {
+    height: 15px;
+    background-color: #aaaaaa;
+    clip-path: polygon(10% 0, 90% 0, 100% 100%, 0 100%);
+}
+
+.details {
+    width: 300px;
+    color: #333333;
+}
+
+.details h2 {
+    color: #222222;
+    font-size: 22px;
+}
+
+.details p {
+    font-size: 13px;
+    color: #666666;
+}
+
+.details h3 {
+    font-size: 16px;
+}
+
+.details ul {
+    padding-left: 20px;
+    line-height: 22px;
+    font-size: 13px;
+}
+
+.price {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.price span {
+    color: #a33b3b;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+button {
+    border: none;
+    color: white;
+    padding: 9px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.buy {
+    background-color: #0878c9;
+}
+
+.cart {
+    background-color: #d58b28;
+}
